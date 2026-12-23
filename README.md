@@ -202,41 +202,13 @@ Examples include:
 
 ### Total Hospitals
 
-``` dax
-Total Hospitals =
-DISTINCTCOUNT('Hospital_Info'[Facility ID])
-```
-
 ### Average Hospital Rating
-
-``` dax
-Average Hospital Rating =
-AVERAGE('Hospital_Info'[Hospital overall rating])
-```
 
 ### Hospitals with Available Ratings
 
-``` dax
-Hospitals with Available Ratings =
-CALCULATE(
-    DISTINCTCOUNT('Hospital_Info'[Facility ID]),
-    NOT ISBLANK('Hospital_Info'[Hospital overall rating])
-)
-```
-
 ### Total Completed Surveys
 
-``` dax
-Total Completed Surveys =
-SUM('HCAHPS_Data'[Completed Surveys])
-```
-
 ### Average Patient Star Rating
-
-``` dax
-Average Patient Star Rating =
-AVERAGE('HCAHPS_Data'[Patient Survey Star Rating])
-```
 
 Additional measures were created for survey response rate, mortality,
 patient safety, readmission, and Better / No Different / Worse
@@ -425,9 +397,6 @@ hospital-patient-experience-analysis/
 ## Hospital Quality & Performance  <img width="1366" height="720" alt="Hospital Quality   Performance" src="https://github.com/user-attachments/assets/6cea1ca6-f0b0-4c92-89ef-791458a67a21" />
 ## Overall Insights & Findings <img width="1366" height="720" alt="Overall Insights   Findings" src="https://github.com/user-attachments/assets/a6757d5c-93ed-4974-9610-874068f21f7c" />
 ## Patient Experience Analysis <img width="1366" height="720" alt="Patient Experience Analysis" src="https://github.com/user-attachments/assets/1d75ce7c-1b63-46aa-bc48-e91e89357f5d" />
-
-
-
 
 
 
