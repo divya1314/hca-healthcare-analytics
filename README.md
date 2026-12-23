@@ -404,8 +404,6 @@ improvement.
 
 ## 15. Repository Structure
 
-A suggested repository structure is:
-
 ``` text
 hospital-patient-experience-analysis/
 │
@@ -421,10 +419,19 @@ hospital-patient-experience-analysis/
 └── screenshots/
     └── (Add dashboard screenshots)
 ```
+## Dashboard Screenshots
+## Home <img width="1366" height="720" alt="Home" src="https://github.com/user-attachments/assets/e7518a68-4cd3-408a-af99-64a5466155d0" />
+## Hospital Benchmark Analysis <img width="1366" height="720" alt="Hospital Benchmark Analysis" src="https://github.com/user-attachments/assets/fbe78728-80a4-4c8e-b8b9-522e7f1869be" />
+## Hospital Quality & Performance  <img width="1366" height="720" alt="Hospital Quality   Performance" src="https://github.com/user-attachments/assets/6cea1ca6-f0b0-4c92-89ef-791458a67a21" />
+## Overall Insights & Findings <img width="1366" height="720" alt="Overall Insights   Findings" src="https://github.com/user-attachments/assets/a6757d5c-93ed-4974-9610-874068f21f7c" />
+## Patient Experience Analysis <img width="1366" height="720" alt="Patient Experience Analysis" src="https://github.com/user-attachments/assets/1d75ce7c-1b63-46aa-bc48-e91e89357f5d" />
 
-Only upload datasets if their licence and sharing terms permit
-redistribution. If the source files are large or restricted, provide the
-official CMS dataset links instead.
+
+
+
+
+
+
 
 ------------------------------------------------------------------------
 
