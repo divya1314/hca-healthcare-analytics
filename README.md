@@ -1,4 +1,4 @@
-# HOSPITAL PATIENT EXPERIENCE & QUALITY ANALYSIS
+# HCA Healthcare – Comparative Patient Experience & Quality Analysis Using HCAHPS Data
 
 A healthcare data analytics project focused on exploring patient
 experience, hospital quality measures, and overall hospital ratings
