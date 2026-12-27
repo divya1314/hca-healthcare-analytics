@@ -393,13 +393,10 @@ hospital-patient-experience-analysis/
 ```
 ## Dashboard Screenshots
 ## Home <img width="1366" height="720" alt="Home" src="https://github.com/user-attachments/assets/e7518a68-4cd3-408a-af99-64a5466155d0" />
-## Hospital Benchmark Analysis <img width="1366" height="720" alt="Hospital Benchmark Analysis" src="https://github.com/user-attachments/assets/fbe78728-80a4-4c8e-b8b9-522e7f1869be" />
-## Hospital Quality & Performance  <img width="1366" height="720" alt="Hospital Quality   Performance" src="https://github.com/user-attachments/assets/6cea1ca6-f0b0-4c92-89ef-791458a67a21" />
-## Overall Insights & Findings <img width="1366" height="720" alt="Overall Insights   Findings" src="https://github.com/user-attachments/assets/a6757d5c-93ed-4974-9610-874068f21f7c" />
-## Patient Experience Analysis <img width="1366" height="720" alt="Patient Experience Analysis" src="https://github.com/user-attachments/assets/1d75ce7c-1b63-46aa-bc48-e91e89357f5d" />
-
-
-
+## Patient Experience Analysis <img width="990" height="539" alt="Patient Experience Analysis" src="https://github.com/user-attachments/assets/7f108a56-e2d3-4e2f-9685-2906b0ecd66a" />
+## Hospital Benchmark Analysis <img width="991" height="541" alt="Hospital Benchmark Analysis" src="https://github.com/user-attachments/assets/7ecfa27d-1e69-4ef0-93cd-46c42336d66d" />
+## Hospital Quality & Performance  <img width="992" height="545" alt="Hospital Quality   Performance" src="https://github.com/user-attachments/assets/1aae9ece-d5ae-4356-a46f-f20eee5e3cd0" />
+## Overall Insights & Findings <img width="981" height="544" alt="Overall Insights   Findings" src="https://github.com/user-attachments/assets/78e7937d-4223-43e1-ac4d-b63907ad560a" />
 
 
 ------------------------------------------------------------------------
